@@ -1,5 +1,8 @@
 # LCM-LoRA
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-c8ff4d?style=flat-square)](LICENSE)
+[![Portfolio](https://img.shields.io/badge/portfolio-ayush--thakur02.github.io-67e8f9?style=flat-square)](https://ayush-thakur02.github.io)
+
 Few-step image generation with Latent Consistency Models and LoRA adapters, packaged as a
 Google Colab notebook. The notebook supports SDXL, SD 1.5, and SSD-1B base models with
 their matching LCM LoRA adapters.
